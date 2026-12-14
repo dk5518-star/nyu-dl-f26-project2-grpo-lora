@@ -1,0 +1,15 @@
+{"step": 0, "acc": 0.95, "acc_easy": 0.99, "acc_medium": 1.0, "acc_hard": 0.86, "parsed_rate": 1.0, "strict_rate": 1.0}
+{"acc": 0.9533333333333334, "acc_easy": 0.99, "acc_medium": 0.99, "acc_hard": 0.88, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 25, "minutes": 1.7211141188939412}
+{"acc": 0.95, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.86, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 50, "minutes": 3.163779107729594}
+{"acc": 0.9433333333333334, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.84, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 75, "minutes": 4.5566301345825195}
+{"acc": 0.9466666666666667, "acc_easy": 1.0, "acc_medium": 0.98, "acc_hard": 0.86, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 100, "minutes": 5.8946946104367575}
+{"acc": 0.95, "acc_easy": 1.0, "acc_medium": 0.98, "acc_hard": 0.87, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 125, "minutes": 7.243633540471395}
+{"acc": 0.9533333333333334, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.87, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 150, "minutes": 8.4930926044782}
+{"acc": 0.9533333333333334, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.87, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 175, "minutes": 9.664530225594838}
+{"acc": 0.95, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.86, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 200, "minutes": 10.89789131085078}
+{"acc": 0.9433333333333334, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.84, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 225, "minutes": 12.112112518151601}
+{"acc": 0.95, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.86, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 250, "minutes": 13.541643500328064}
+{"acc": 0.9466666666666667, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.85, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 275, "minutes": 14.994330084323883}
+{"acc": 0.95, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.86, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 300, "minutes": 16.44088613986969}
+{"acc": 0.9466666666666667, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.85, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 325, "minutes": 17.67761825323105}
+{"acc": 0.9466666666666667, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.85, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 337, "minutes": 18.266349430878957}

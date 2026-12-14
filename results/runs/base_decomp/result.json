@@ -1,0 +1,21 @@
+{
+  "name": "base_decomp",
+  "kind": "eval",
+  "val": {
+    "acc": 0.49666666666666665,
+    "acc_easy": 0.62,
+    "acc_medium": 0.41,
+    "acc_hard": 0.46,
+    "parsed_rate": 0.9533333333333334,
+    "strict_rate": 0.67,
+    "seconds": 4.617251634597778
+  },
+  "val_acc": 0.49666666666666665,
+  "trainable_params": 0,
+  "train_minutes": 0,
+  "config": {
+    "kind": "eval",
+    "name": "base_decomp",
+    "prompt": "decomp"
+  }
+}

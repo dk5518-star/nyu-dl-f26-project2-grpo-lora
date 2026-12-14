@@ -1,0 +1,21 @@
+{
+  "name": "base_basic",
+  "kind": "eval",
+  "val": {
+    "acc": 0.7033333333333334,
+    "acc_easy": 0.88,
+    "acc_medium": 0.39,
+    "acc_hard": 0.84,
+    "parsed_rate": 0.81,
+    "strict_rate": 0.6466666666666666,
+    "seconds": 8.351423501968384
+  },
+  "val_acc": 0.7033333333333334,
+  "trainable_params": 0,
+  "train_minutes": 0,
+  "config": {
+    "kind": "eval",
+    "name": "base_basic",
+    "prompt": "basic"
+  }
+}

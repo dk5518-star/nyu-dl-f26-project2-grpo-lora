@@ -1,0 +1,10 @@
+{"step": 0, "acc": 0.7033333333333334, "acc_easy": 0.89, "acc_medium": 0.37, "acc_hard": 0.85, "parsed_rate": 0.81, "strict_rate": 0.6366666666666667}
+{"acc": 0.9266666666666666, "acc_easy": 0.99, "acc_medium": 0.99, "acc_hard": 0.8, "parsed_rate": 1.0, "strict_rate": 0.9966666666666667, "step": 25, "minutes": 2.2202868382136027}
+{"acc": 0.94, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.83, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 50, "minutes": 3.654455534617106}
+{"acc": 0.94, "acc_easy": 1.0, "acc_medium": 1.0, "acc_hard": 0.82, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 75, "minutes": 4.797689056396484}
+{"acc": 0.9433333333333334, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.84, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 100, "minutes": 5.881313812732697}
+{"acc": 0.9566666666666667, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.88, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 125, "minutes": 7.018469520409902}
+{"acc": 0.95, "acc_easy": 1.0, "acc_medium": 0.98, "acc_hard": 0.87, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 150, "minutes": 8.141652162869772}
+{"acc": 0.9433333333333334, "acc_easy": 1.0, "acc_medium": 0.98, "acc_hard": 0.85, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 175, "minutes": 9.25538210471471}
+{"acc": 0.95, "acc_easy": 1.0, "acc_medium": 0.98, "acc_hard": 0.87, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 200, "minutes": 10.310767610867819}
+{"acc": 0.95, "acc_easy": 1.0, "acc_medium": 0.99, "acc_hard": 0.86, "parsed_rate": 1.0, "strict_rate": 1.0, "step": 225, "minutes": 11.411124380429586}

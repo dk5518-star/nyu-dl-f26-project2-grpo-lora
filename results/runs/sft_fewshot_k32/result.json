@@ -1,0 +1,51 @@
+{
+  "name": "sft_fewshot_k32",
+  "kind": "sft",
+  "trainable_params": 540672,
+  "train_minutes": 7.981940444310506,
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "n_traces": 2077,
+  "coverage": {
+    "easy": 0.8916666666666667,
+    "medium": 0.9783333333333334,
+    "hard": 0.5533333333333333
+  },
+  "config": {
+    "name": "sft_fewshot_k32",
+    "seed": 0,
+    "prompt": "fewshot",
+    "sample_from": null,
+    "samples_per_q": 32,
+    "sample_temperature": 0.8,
+    "max_keep_per_q": 4,
+    "prefer_short": true,
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "lora_targets": [
+      "q_proj",
+      "v_proj"
+    ],
+    "rank_pattern": null,
+    "lora_dropout": 0.0,
+    "lr": 0.0001,
+    "epochs": 2,
+    "batch_size": 32,
+    "warmup_ratio": 0.05,
+    "kind": "sft",
+    "lora_preset": "qv8",
+    "alpha_mult": 2
+  },
+  "val": {
+    "acc": 0.9466666666666667,
+    "acc_easy": 0.99,
+    "acc_medium": 1.0,
+    "acc_hard": 0.85,
+    "parsed_rate": 0.9966666666666667,
+    "strict_rate": 0.9966666666666667
+  },
+  "test": {
+    "parsed_rate": 0.9933333333333333,
+    "strict_rate": 0.9933333333333333
+  },
+  "val_acc": 0.9466666666666667
+}

@@ -1,0 +1,21 @@
+{
+  "name": "base_mulsplit2",
+  "kind": "eval",
+  "val": {
+    "acc": 0.6366666666666667,
+    "acc_easy": 0.95,
+    "acc_medium": 0.79,
+    "acc_hard": 0.17,
+    "parsed_rate": 1.0,
+    "strict_rate": 0.71,
+    "seconds": 2.9267520904541016
+  },
+  "val_acc": 0.6366666666666667,
+  "trainable_params": 0,
+  "train_minutes": 0,
+  "config": {
+    "kind": "eval",
+    "name": "base_mulsplit2",
+    "prompt": "mulsplit2"
+  }
+}

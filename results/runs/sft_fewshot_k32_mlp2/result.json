@@ -1,0 +1,53 @@
+{
+  "name": "sft_fewshot_k32_mlp2",
+  "kind": "sft",
+  "trainable_params": 829440,
+  "train_minutes": 7.198791162172953,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "n_traces": 2080,
+  "coverage": {
+    "easy": 0.89,
+    "medium": 0.96,
+    "hard": 0.5583333333333333
+  },
+  "config": {
+    "name": "sft_fewshot_k32_mlp2",
+    "seed": 0,
+    "prompt": "fewshot",
+    "sample_from": null,
+    "samples_per_q": 32,
+    "sample_temperature": 0.8,
+    "max_keep_per_q": 4,
+    "prefer_short": true,
+    "lora_r": 2,
+    "lora_alpha": 4,
+    "lora_targets": [
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "rank_pattern": null,
+    "lora_dropout": 0.0,
+    "lr": 0.0001,
+    "epochs": 2,
+    "batch_size": 32,
+    "warmup_ratio": 0.05,
+    "kind": "sft",
+    "lora_preset": "mlp2",
+    "alpha_mult": 2,
+    "alpha_pattern": null
+  },
+  "val": {
+    "acc": 0.9366666666666666,
+    "acc_easy": 1.0,
+    "acc_medium": 0.99,
+    "acc_hard": 0.82,
+    "parsed_rate": 1.0,
+    "strict_rate": 1.0
+  },
+  "test": {
+    "parsed_rate": 0.9966666666666667,
+    "strict_rate": 0.9966666666666667
+  },
+  "val_acc": 0.9366666666666666
+}

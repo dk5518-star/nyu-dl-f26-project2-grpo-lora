@@ -1,0 +1,300 @@
+{"id": "validation_0000", "expression": "69 - 41", "difficulty": "easy", "pred": 28, "strict_ok": true, "completion": "69 - 41 = 28\nFINAL: 28", "answer": 28, "correct": true}
+{"id": "validation_0001", "expression": "17 * 9", "difficulty": "medium", "pred": 153, "strict_ok": true, "completion": "17 * 9 = 153\nFINAL: 153", "answer": 153, "correct": true}
+{"id": "validation_0002", "expression": "79 - 78", "difficulty": "easy", "pred": 1, "strict_ok": true, "completion": "79 - 78 = 1\n\nFINAL: 1", "answer": 1, "correct": true}
+{"id": "validation_0003", "expression": "66 * 78 - 26", "difficulty": "hard", "pred": 5122, "strict_ok": true, "completion": "66 * 78 - 26 = 5148 - 26 = 5122\nFINAL: 5122", "answer": 5122, "correct": true}
+{"id": "validation_0004", "expression": "50 + 8 * 9", "difficulty": "medium", "pred": 122, "strict_ok": true, "completion": "50 + 8 * 9 = 50 + 72 = 122\nFINAL: 122", "answer": 122, "correct": true}
+{"id": "validation_0005", "expression": "31 + 89", "difficulty": "easy", "pred": 120, "strict_ok": true, "completion": "31 + 89 = 120\nFINAL: 120", "answer": 120, "correct": true}
+{"id": "validation_0006", "expression": "(75 - 23) * 7", "difficulty": "hard", "pred": 364, "strict_ok": true, "completion": "(75 - 23) * 7 = 52 * 7 = 364\nFINAL: 364", "answer": 364, "correct": true}
+{"id": "validation_0007", "expression": "25 + 47", "difficulty": "easy", "pred": 72, "strict_ok": true, "completion": "25 + 47 = 72\nFINAL: 72", "answer": 72, "correct": true}
+{"id": "validation_0008", "expression": "22 + 45", "difficulty": "easy", "pred": 67, "strict_ok": true, "completion": "22 + 45 = 67\nFINAL: 67", "answer": 67, "correct": true}
+{"id": "validation_0009", "expression": "39 * 64 - 29", "difficulty": "hard", "pred": 2467, "strict_ok": true, "completion": "39 * 64 - 29 = 2496 - 29 = 2467\nFINAL: 2467", "answer": 2467, "correct": true}
+{"id": "validation_0010", "expression": "42 * 7", "difficulty": "medium", "pred": 294, "strict_ok": true, "completion": "42 * 7 = 294\nFINAL: 294", "answer": 294, "correct": true}
+{"id": "validation_0011", "expression": "86 + 5 * 7", "difficulty": "medium", "pred": 121, "strict_ok": true, "completion": "86 + 5 * 7 = 86 + 35 = 121\nFINAL: 121", "answer": 121, "correct": true}
+{"id": "validation_0012", "expression": "24 * 3", "difficulty": "medium", "pred": 72, "strict_ok": true, "completion": "24 * 3 = 72\nFINAL: 72", "answer": 72, "correct": true}
+{"id": "validation_0013", "expression": "49 + 2 * 4", "difficulty": "medium", "pred": 57, "strict_ok": true, "completion": "49 + 2 * 4 = 49 + 8 = 57\nFINAL: 57", "answer": 57, "correct": true}
+{"id": "validation_0014", "expression": "(99 - 42) * 8", "difficulty": "hard", "pred": 456, "strict_ok": true, "completion": "(99 - 42) * 8 = 57 * 8 = 456\n\nFINAL: 456", "answer": 456, "correct": true}
+{"id": "validation_0015", "expression": "45 * 2", "difficulty": "medium", "pred": 90, "strict_ok": true, "completion": "45 * 2 = 90\nFINAL: 90", "answer": 90, "correct": true}
+{"id": "validation_0016", "expression": "15 * 8", "difficulty": "medium", "pred": 120, "strict_ok": true, "completion": "15 * 8 = 120\nFINAL: 120", "answer": 120, "correct": true}
+{"id": "validation_0017", "expression": "46 + 83", "difficulty": "easy", "pred": 129, "strict_ok": true, "completion": "46 + 83 = 129\nFINAL: 129", "answer": 129, "correct": true}
+{"id": "validation_0018", "expression": "(75 - 57) * 5", "difficulty": "hard", "pred": 90, "strict_ok": true, "completion": "(75 - 57) * 5 = 18 * 5 = 90\nFINAL: 90", "answer": 90, "correct": true}
+{"id": "validation_0019", "expression": "73 + 3 * 6", "difficulty": "medium", "pred": 91, "strict_ok": true, "completion": "73 + 3 * 6 = 73 + 18 = 91\nFINAL: 91", "answer": 91, "correct": true}
+{"id": "validation_0020", "expression": "72 * 85 - 44", "difficulty": "hard", "pred": 6076, "strict_ok": true, "completion": "72 * 85 - 44 = 6120 - 44 = 6076\nFINAL: 6076", "answer": 6076, "correct": true}
+{"id": "validation_0021", "expression": "(89 - 18) * 6", "difficulty": "hard", "pred": 426, "strict_ok": true, "completion": "(89 - 18) * 6 = 71 * 6 = 426\nFINAL: 426", "answer": 426, "correct": true}
+{"id": "validation_0022", "expression": "85 + 94", "difficulty": "easy", "pred": 179, "strict_ok": true, "completion": "85 + 94 = 179\nFINAL: 179", "answer": 179, "correct": true}
+{"id": "validation_0023", "expression": "84 - 13", "difficulty": "easy", "pred": 71, "strict_ok": true, "completion": "84 - 13 = 71\nFINAL: 71", "answer": 71, "correct": true}
+{"id": "validation_0024", "expression": "(65 - 19) * 9", "difficulty": "hard", "pred": 414, "strict_ok": true, "completion": "(65 - 19) * 9 = 46 * 9 = 414\nFINAL: 414", "answer": 414, "correct": true}
+{"id": "validation_0025", "expression": "22 + 5 * 6", "difficulty": "medium", "pred": 52, "strict_ok": true, "completion": "22 + 5 * 6 = 22 + 30 = 52\nFINAL: 52", "answer": 52, "correct": true}
+{"id": "validation_0026", "expression": "39 + 65", "difficulty": "easy", "pred": 104, "strict_ok": true, "completion": "39 + 65 = 104\nFINAL: 104", "answer": 104, "correct": true}
+{"id": "validation_0027", "expression": "(65 - 33) * 5", "difficulty": "hard", "pred": 160, "strict_ok": true, "completion": "(65 - 33) * 5 = 32 * 5 = 160\nFINAL: 160", "answer": 160, "correct": true}
+{"id": "validation_0028", "expression": "92 * 3", "difficulty": "medium", "pred": 276, "strict_ok": true, "completion": "92 * 3 = 276\nFINAL: 276", "answer": 276, "correct": true}
+{"id": "validation_0029", "expression": "75 + 3 * 5", "difficulty": "medium", "pred": 90, "strict_ok": true, "completion": "75 + 3 * 5 = 75 + 15 = 90\nFINAL: 90", "answer": 90, "correct": true}
+{"id": "validation_0030", "expression": "44 + 76", "difficulty": "easy", "pred": 120, "strict_ok": true, "completion": "44 + 76 = 120\nFINAL: 120", "answer": 120, "correct": true}
+{"id": "validation_0031", "expression": "(36 - 15) * 8", "difficulty": "hard", "pred": 168, "strict_ok": true, "completion": "(36 - 15) * 8 = 21 * 8 = 168\nFINAL: 168", "answer": 168, "correct": true}
+{"id": "validation_0032", "expression": "(99 - 52) * 7", "difficulty": "hard", "pred": 329, "strict_ok": true, "completion": "(99 - 52) * 7 = 47 * 7 = 329\nFINAL: 329", "answer": 329, "correct": true}
+{"id": "validation_0033", "expression": "(93 - 93) * 9", "difficulty": "hard", "pred": 0, "strict_ok": true, "completion": "(93 - 93) * 9 = 0 * 9 = 0\nFINAL: 0", "answer": 0, "correct": true}
+{"id": "validation_0034", "expression": "68 + 4 * 8", "difficulty": "medium", "pred": 100, "strict_ok": true, "completion": "68 + 4 * 8 = 68 + 32 = 100\nFINAL: 100", "answer": 100, "correct": true}
+{"id": "validation_0035", "expression": "32 * 2", "difficulty": "medium", "pred": 64, "strict_ok": true, "completion": "32 * 2 = 64\nFINAL: 64", "answer": 64, "correct": true}
+{"id": "validation_0036", "expression": "46 - 38", "difficulty": "easy", "pred": 8, "strict_ok": true, "completion": "46 - 38 = 8\n\nFINAL: 8", "answer": 8, "correct": true}
+{"id": "validation_0037", "expression": "33 * 9", "difficulty": "medium", "pred": 297, "strict_ok": true, "completion": "33 * 9 = 297\nFINAL: 297", "answer": 297, "correct": true}
+{"id": "validation_0038", "expression": "79 + 87", "difficulty": "easy", "pred": 166, "strict_ok": true, "completion": "79 + 87 = 166\nFINAL: 166", "answer": 166, "correct": true}
+{"id": "validation_0039", "expression": "18 * 75 - 86", "difficulty": "hard", "pred": 1264, "strict_ok": true, "completion": "18 * 75 - 86 = 1350 - 86 = 1264\nFINAL: 1264", "answer": 1264, "correct": true}
+{"id": "validation_0040", "expression": "13 * 67 - 84", "difficulty": "hard", "pred": 787, "strict_ok": true, "completion": "13 * 67 - 84 = 871 - 84 = 787\nFINAL: 787", "answer": 787, "correct": true}
+{"id": "validation_0041", "expression": "96 + 3 * 3", "difficulty": "medium", "pred": 105, "strict_ok": true, "completion": "96 + 3 * 3 = 96 + 9 = 105\nFINAL: 105", "answer": 105, "correct": true}
+{"id": "validation_0042", "expression": "16 * 61 - 38", "difficulty": "hard", "pred": 938, "strict_ok": true, "completion": "16 * 61 - 38 = 976 - 38 = 938\nFINAL: 938", "answer": 938, "correct": true}
+{"id": "validation_0043", "expression": "65 + 97", "difficulty": "easy", "pred": 162, "strict_ok": true, "completion": "65 + 97 = 162\nFINAL: 162", "answer": 162, "correct": true}
+{"id": "validation_0044", "expression": "88 * 2", "difficulty": "medium", "pred": 176, "strict_ok": true, "completion": "88 * 2 = 176\nFINAL: 176", "answer": 176, "correct": true}
+{"id": "validation_0045", "expression": "11 * 49 - 65", "difficulty": "hard", "pred": 474, "strict_ok": true, "completion": "11 * 49 - 65 = 539 - 65 = 474\nFINAL: 474", "answer": 474, "correct": true}
+{"id": "validation_0046", "expression": "40 * 95 - 50", "difficulty": "hard", "pred": 3750, "strict_ok": true, "completion": "40 * 95 - 50 = 3800 - 50 = 3750\nFINAL: 3750", "answer": 3750, "correct": true}
+{"id": "validation_0047", "expression": "43 * 8", "difficulty": "medium", "pred": 344, "strict_ok": true, "completion": "43 * 8 = 344\nFINAL: 344", "answer": 344, "correct": true}
+{"id": "validation_0048", "expression": "13 * 8", "difficulty": "medium", "pred": 104, "strict_ok": true, "completion": "13 * 8 = 104\nFINAL: 104", "answer": 104, "correct": true}
+{"id": "validation_0049", "expression": "98 + 5 * 9", "difficulty": "medium", "pred": 143, "strict_ok": true, "completion": "98 + 5 * 9 = 98 + 45 = 143\nFINAL: 143", "answer": 143, "correct": true}
+{"id": "validation_0050", "expression": "70 + 5 * 8", "difficulty": "medium", "pred": 110, "strict_ok": true, "completion": "70 + 5 * 8 = 70 + 40 = 110\nFINAL: 110", "answer": 110, "correct": true}
+{"id": "validation_0051", "expression": "47 + 77", "difficulty": "easy", "pred": 124, "strict_ok": true, "completion": "47 + 77 = 124\nFINAL: 124", "answer": 124, "correct": true}
+{"id": "validation_0052", "expression": "57 + 69", "difficulty": "easy", "pred": 126, "strict_ok": true, "completion": "57 + 69 = 126\nFINAL: 126", "answer": 126, "correct": true}
+{"id": "validation_0053", "expression": "40 * 5", "difficulty": "medium", "pred": 200, "strict_ok": true, "completion": "40 * 5 = 200\nFINAL: 200", "answer": 200, "correct": true}
+{"id": "validation_0054", "expression": "26 * 2", "difficulty": "medium", "pred": 52, "strict_ok": true, "completion": "26 * 2 = 52\nFINAL: 52", "answer": 52, "correct": true}
+{"id": "validation_0055", "expression": "(82 - 62) * 8", "difficulty": "hard", "pred": 160, "strict_ok": true, "completion": "(82 - 62) * 8 = 20 * 8 = 160\nFINAL: 160", "answer": 160, "correct": true}
+{"id": "validation_0056", "expression": "59 - 15", "difficulty": "easy", "pred": 44, "strict_ok": true, "completion": "59 - 15 = 44\nFINAL: 44", "answer": 44, "correct": true}
+{"id": "validation_0057", "expression": "28 * 7", "difficulty": "medium", "pred": 196, "strict_ok": true, "completion": "28 * 7 = 196\nFINAL: 196", "answer": 196, "correct": true}
+{"id": "validation_0058", "expression": "39 * 6", "difficulty": "medium", "pred": 234, "strict_ok": true, "completion": "39 * 6 = 234\nFINAL: 234", "answer": 234, "correct": true}
+{"id": "validation_0059", "expression": "40 + 3 * 6", "difficulty": "medium", "pred": 58, "strict_ok": true, "completion": "40 + 3 * 6 = 40 + 18 = 58\nFINAL: 58", "answer": 58, "correct": true}
+{"id": "validation_0060", "expression": "44 * 8", "difficulty": "medium", "pred": 352, "strict_ok": true, "completion": "44 * 8 = 352\nFINAL: 352", "answer": 352, "correct": true}
+{"id": "validation_0061", "expression": "(72 - 58) * 5", "difficulty": "hard", "pred": 70, "strict_ok": true, "completion": "(72 - 58) * 5 = 14 * 5 = 70\nFINAL: 70", "answer": 70, "correct": true}
+{"id": "validation_0062", "expression": "37 + 99", "difficulty": "easy", "pred": 136, "strict_ok": true, "completion": "37 + 99 = 136\nFINAL: 136", "answer": 136, "correct": true}
+{"id": "validation_0063", "expression": "28 - 18", "difficulty": "easy", "pred": 10, "strict_ok": true, "completion": "28 - 18 = 10\nFINAL: 10", "answer": 10, "correct": true}
+{"id": "validation_0064", "expression": "58 + 2 * 5", "difficulty": "medium", "pred": 68, "strict_ok": true, "completion": "58 + 2 * 5 = 58 + 10 = 68\nFINAL: 68", "answer": 68, "correct": true}
+{"id": "validation_0065", "expression": "63 * 73 - 16", "difficulty": "hard", "pred": 4493, "strict_ok": true, "completion": "63 * 73 - 16 = 4509 - 16 = 4493\nFINAL: 4493", "answer": 4583, "correct": false}
+{"id": "validation_0066", "expression": "56 * 78 - 25", "difficulty": "hard", "pred": 4343, "strict_ok": true, "completion": "56 * 78 - 25 = 4368 - 25 = 4343\nFINAL: 4343", "answer": 4343, "correct": true}
+{"id": "validation_0067", "expression": "(84 - 11) * 4", "difficulty": "hard", "pred": 292, "strict_ok": true, "completion": "(84 - 11) * 4 = 73 * 4 = 292\nFINAL: 292", "answer": 292, "correct": true}
+{"id": "validation_0068", "expression": "27 * 56 - 19", "difficulty": "hard", "pred": 1493, "strict_ok": true, "completion": "27 * 56 - 19 = 1512 - 19 = 1493\nFINAL: 1493", "answer": 1493, "correct": true}
+{"id": "validation_0069", "expression": "(66 - 41) * 5", "difficulty": "hard", "pred": 125, "strict_ok": true, "completion": "(66 - 41) * 5 = 25 * 5 = 125\nFINAL: 125", "answer": 125, "correct": true}
+{"id": "validation_0070", "expression": "84 - 57", "difficulty": "easy", "pred": 27, "strict_ok": true, "completion": "84 - 57 = 27\nFINAL: 27", "answer": 27, "correct": true}
+{"id": "validation_0071", "expression": "11 * 46 - 93", "difficulty": "hard", "pred": 413, "strict_ok": true, "completion": "11 * 46 - 93 = 506 - 93 = 413\nFINAL: 413", "answer": 413, "correct": true}
+{"id": "validation_0072", "expression": "31 * 9", "difficulty": "medium", "pred": 279, "strict_ok": true, "completion": "31 * 9 = 279\nFINAL: 279", "answer": 279, "correct": true}
+{"id": "validation_0073", "expression": "(77 - 60) * 9", "difficulty": "hard", "pred": 153, "strict_ok": true, "completion": "(77 - 60) * 9 = 17 * 9 = 153\nFINAL: 153", "answer": 153, "correct": true}
+{"id": "validation_0074", "expression": "60 - 38", "difficulty": "easy", "pred": 22, "strict_ok": true, "completion": "60 - 38 = 22\nFINAL: 22", "answer": 22, "correct": true}
+{"id": "validation_0075", "expression": "21 * 7", "difficulty": "medium", "pred": 147, "strict_ok": true, "completion": "21 * 7 = 147\nFINAL: 147", "answer": 147, "correct": true}
+{"id": "validation_0076", "expression": "46 - 31", "difficulty": "easy", "pred": 15, "strict_ok": true, "completion": "46 - 31 = 15\nFINAL: 15", "answer": 15, "correct": true}
+{"id": "validation_0077", "expression": "62 - 50", "difficulty": "easy", "pred": 12, "strict_ok": true, "completion": "62 - 50 = 12\nFINAL: 12", "answer": 12, "correct": true}
+{"id": "validation_0078", "expression": "(75 - 54) * 2", "difficulty": "hard", "pred": 42, "strict_ok": true, "completion": "(75 - 54) * 2 = 21 * 2 = 42\nFINAL: 42", "answer": 42, "correct": true}
+{"id": "validation_0079", "expression": "12 + 74", "difficulty": "easy", "pred": 86, "strict_ok": true, "completion": "12 + 74 = 86\nFINAL: 86", "answer": 86, "correct": true}
+{"id": "validation_0080", "expression": "16 + 4 * 5", "difficulty": "medium", "pred": 36, "strict_ok": true, "completion": "16 + 4 * 5 = 16 + 20 = 36\nFINAL: 36", "answer": 36, "correct": true}
+{"id": "validation_0081", "expression": "70 - 68", "difficulty": "easy", "pred": 2, "strict_ok": true, "completion": "70 - 68 = 2\n\nFINAL: 2", "answer": 2, "correct": true}
+{"id": "validation_0082", "expression": "45 - 30", "difficulty": "easy", "pred": 15, "strict_ok": true, "completion": "45 - 30 = 15\nFINAL: 15", "answer": 15, "correct": true}
+{"id": "validation_0083", "expression": "36 * 81 - 62", "difficulty": "hard", "pred": 2854, "strict_ok": true, "completion": "36 * 81 - 62 = 2916 - 62 = 2854\nFINAL: 2854", "answer": 2854, "correct": true}
+{"id": "validation_0084", "expression": "45 + 88", "difficulty": "easy", "pred": 133, "strict_ok": true, "completion": "45 + 88 = 133\nFINAL: 133", "answer": 133, "correct": true}
+{"id": "validation_0085", "expression": "17 + 67", "difficulty": "easy", "pred": 84, "strict_ok": true, "completion": "17 + 67 = 84\nFINAL: 84", "answer": 84, "correct": true}
+{"id": "validation_0086", "expression": "40 + 92", "difficulty": "easy", "pred": 132, "strict_ok": true, "completion": "40 + 92 = 132\nFINAL: 132", "answer": 132, "correct": true}
+{"id": "validation_0087", "expression": "28 + 59", "difficulty": "easy", "pred": 87, "strict_ok": true, "completion": "28 + 59 = 87\nFINAL: 87", "answer": 87, "correct": true}
+{"id": "validation_0088", "expression": "65 + 2 * 9", "difficulty": "medium", "pred": 83, "strict_ok": true, "completion": "65 + 2 * 9 = 65 + 18 = 83\nFINAL: 83", "answer": 83, "correct": true}
+{"id": "validation_0089", "expression": "97 - 40", "difficulty": "easy", "pred": 57, "strict_ok": true, "completion": "97 - 40 = 57\nFINAL: 57", "answer": 57, "correct": true}
+{"id": "validation_0090", "expression": "(90 - 36) * 8", "difficulty": "hard", "pred": 432, "strict_ok": true, "completion": "(90 - 36) * 8 = 54 * 8 = 432\nFINAL: 432", "answer": 432, "correct": true}
+{"id": "validation_0091", "expression": "43 - 39", "difficulty": "easy", "pred": 4, "strict_ok": true, "completion": "43 - 39 = 4\n\nFINAL: 4", "answer": 4, "correct": true}
+{"id": "validation_0092", "expression": "90 + 3 * 9", "difficulty": "medium", "pred": 117, "strict_ok": true, "completion": "90 + 3 * 9 = 90 + 27 = 117\nFINAL: 117", "answer": 117, "correct": true}
+{"id": "validation_0093", "expression": "15 + 37", "difficulty": "easy", "pred": 52, "strict_ok": true, "completion": "15 + 37 = 52\nFINAL: 52", "answer": 52, "correct": true}
+{"id": "validation_0094", "expression": "31 + 54", "difficulty": "easy", "pred": 85, "strict_ok": true, "completion": "31 + 54 = 85\nFINAL: 85", "answer": 85, "correct": true}
+{"id": "validation_0095", "expression": "57 * 79 - 22", "difficulty": "hard", "pred": 4571, "strict_ok": true, "completion": "57 * 79 - 22 = 4593 - 22 = 4571\nFINAL: 4571", "answer": 4481, "correct": false}
+{"id": "validation_0096", "expression": "57 + 95", "difficulty": "easy", "pred": 152, "strict_ok": true, "completion": "57 + 95 = 152\nFINAL: 152", "answer": 152, "correct": true}
+{"id": "validation_0097", "expression": "30 * 37 - 71", "difficulty": "hard", "pred": 1039, "strict_ok": true, "completion": "30 * 37 - 71 = 1110 - 71 = 1039\nFINAL: 1039", "answer": 1039, "correct": true}
+{"id": "validation_0098", "expression": "31 + 48", "difficulty": "easy", "pred": 79, "strict_ok": true, "completion": "31 + 48 = 79\nFINAL: 79", "answer": 79, "correct": true}
+{"id": "validation_0099", "expression": "87 + 94", "difficulty": "easy", "pred": 181, "strict_ok": true, "completion": "87 + 94 = 181\nFINAL: 181", "answer": 181, "correct": true}
+{"id": "validation_0100", "expression": "45 * 4", "difficulty": "medium", "pred": 180, "strict_ok": true, "completion": "45 * 4 = 180\nFINAL: 180", "answer": 180, "correct": true}
+{"id": "validation_0101", "expression": "39 + 80", "difficulty": "easy", "pred": 119, "strict_ok": true, "completion": "39 + 80 = 119\nFINAL: 119", "answer": 119, "correct": true}
+{"id": "validation_0102", "expression": "52 + 6 * 8", "difficulty": "medium", "pred": 100, "strict_ok": true, "completion": "52 + 6 * 8 = 52 + 48 = 100\nFINAL: 100", "answer": 100, "correct": true}
+{"id": "validation_0103", "expression": "72 + 3 * 7", "difficulty": "medium", "pred": 93, "strict_ok": true, "completion": "72 + 3 * 7 = 72 + 21 = 93\nFINAL: 93", "answer": 93, "correct": true}
+{"id": "validation_0104", "expression": "(86 - 29) * 8", "difficulty": "hard", "pred": 456, "strict_ok": true, "completion": "(86 - 29) * 8 = 57 * 8 = 456\nFINAL: 456", "answer": 456, "correct": true}
+{"id": "validation_0105", "expression": "79 * 9", "difficulty": "medium", "pred": 711, "strict_ok": true, "completion": "79 * 9 = 711\nFINAL: 711", "answer": 711, "correct": true}
+{"id": "validation_0106", "expression": "21 * 62 - 88", "difficulty": "hard", "pred": 1214, "strict_ok": true, "completion": "21 * 62 - 88 = 1302 - 88 = 1214\nFINAL: 1214", "answer": 1214, "correct": true}
+{"id": "validation_0107", "expression": "(53 - 34) * 8", "difficulty": "hard", "pred": 152, "strict_ok": true, "completion": "(53 - 34) * 8 = 19 * 8 = 152\nFINAL: 152", "answer": 152, "correct": true}
+{"id": "validation_0108", "expression": "78 * 97 - 68", "difficulty": "hard", "pred": 7598, "strict_ok": true, "completion": "78 * 97 - 68 = 7666 - 68 = 7598\nFINAL: 7598", "answer": 7498, "correct": false}
+{"id": "validation_0109", "expression": "(65 - 38) * 5", "difficulty": "hard", "pred": 135, "strict_ok": true, "completion": "(65 - 38) * 5 = 27 * 5 = 135\nFINAL: 135", "answer": 135, "correct": true}
+{"id": "validation_0110", "expression": "83 - 81", "difficulty": "easy", "pred": 2, "strict_ok": true, "completion": "83 - 81 = 2\n\nFINAL: 2", "answer": 2, "correct": true}
+{"id": "validation_0111", "expression": "11 * 34 - 27", "difficulty": "hard", "pred": 347, "strict_ok": true, "completion": "11 * 34 - 27 = 374 - 27 = 347\nFINAL: 347", "answer": 347, "correct": true}
+{"id": "validation_0112", "expression": "(65 - 20) * 2", "difficulty": "hard", "pred": 90, "strict_ok": true, "completion": "(65 - 20) * 2 = 45 * 2 = 90\nFINAL: 90", "answer": 90, "correct": true}
+{"id": "validation_0113", "expression": "(44 - 10) * 6", "difficulty": "hard", "pred": 204, "strict_ok": true, "completion": "(44 - 10) * 6 = 34 * 6 = 204\nFINAL: 204", "answer": 204, "correct": true}
+{"id": "validation_0114", "expression": "(65 - 45) * 8", "difficulty": "hard", "pred": 160, "strict_ok": true, "completion": "(65 - 45) * 8 = 20 * 8 = 160\nFINAL: 160", "answer": 160, "correct": true}
+{"id": "validation_0115", "expression": "49 + 75", "difficulty": "easy", "pred": 124, "strict_ok": true, "completion": "49 + 75 = 124\nFINAL: 124", "answer": 124, "correct": true}
+{"id": "validation_0116", "expression": "68 + 2 * 5", "difficulty": "medium", "pred": 78, "strict_ok": true, "completion": "68 + 2 * 5 = 68 + 10 = 78\nFINAL: 78", "answer": 78, "correct": true}
+{"id": "validation_0117", "expression": "94 + 3 * 7", "difficulty": "medium", "pred": 115, "strict_ok": true, "completion": "94 + 3 * 7 = 94 + 21 = 115\nFINAL: 115", "answer": 115, "correct": true}
+{"id": "validation_0118", "expression": "51 + 5 * 8", "difficulty": "medium", "pred": 91, "strict_ok": true, "completion": "51 + 5 * 8 = 51 + 40 = 91\nFINAL: 91", "answer": 91, "correct": true}
+{"id": "validation_0119", "expression": "(67 - 45) * 8", "difficulty": "hard", "pred": 176, "strict_ok": true, "completion": "(67 - 45) * 8 = 22 * 8 = 176\nFINAL: 176", "answer": 176, "correct": true}
+{"id": "validation_0120", "expression": "13 * 35 - 31", "difficulty": "hard", "pred": 424, "strict_ok": true, "completion": "13 * 35 - 31 = 455 - 31 = 424\nFINAL: 424", "answer": 424, "correct": true}
+{"id": "validation_0121", "expression": "33 + 42", "difficulty": "easy", "pred": 75, "strict_ok": true, "completion": "33 + 42 = 75\nFINAL: 75", "answer": 75, "correct": true}
+{"id": "validation_0122", "expression": "38 * 8", "difficulty": "medium", "pred": 304, "strict_ok": true, "completion": "38 * 8 = 304\nFINAL: 304", "answer": 304, "correct": true}
+{"id": "validation_0123", "expression": "35 * 9", "difficulty": "medium", "pred": 315, "strict_ok": true, "completion": "35 * 9 = 315\nFINAL: 315", "answer": 315, "correct": true}
+{"id": "validation_0124", "expression": "(48 - 14) * 7", "difficulty": "hard", "pred": 238, "strict_ok": true, "completion": "(48 - 14) * 7 = 34 * 7 = 238\nFINAL: 238", "answer": 238, "correct": true}
+{"id": "validation_0125", "expression": "71 - 47", "difficulty": "easy", "pred": 24, "strict_ok": true, "completion": "71 - 47 = 24\nFINAL: 24", "answer": 24, "correct": true}
+{"id": "validation_0126", "expression": "35 * 92 - 56", "difficulty": "hard", "pred": 3164, "strict_ok": true, "completion": "35 * 92 - 56 = 3220 - 56 = 3164\nFINAL: 3164", "answer": 3164, "correct": true}
+{"id": "validation_0127", "expression": "61 * 68 - 36", "difficulty": "hard", "pred": 4072, "strict_ok": true, "completion": "61 * 68 - 36 = 4108 - 36 = 4072\nFINAL: 4072", "answer": 4112, "correct": false}
+{"id": "validation_0128", "expression": "11 - 11", "difficulty": "easy", "pred": 0, "strict_ok": true, "completion": "11 - 11 = 0\nFINAL: 0", "answer": 0, "correct": true}
+{"id": "validation_0129", "expression": "34 + 86", "difficulty": "easy", "pred": 120, "strict_ok": true, "completion": "34 + 86 = 120\nFINAL: 120", "answer": 120, "correct": true}
+{"id": "validation_0130", "expression": "83 * 98 - 18", "difficulty": "hard", "pred": 8256, "strict_ok": true, "completion": "83 * 98 - 18 = 8274 - 18 = 8256\nFINAL: 8256", "answer": 8116, "correct": false}
+{"id": "validation_0131", "expression": "35 * 44 - 34", "difficulty": "hard", "pred": 1506, "strict_ok": true, "completion": "35 * 44 - 34 = 1540 - 34 = 1506\nFINAL: 1506", "answer": 1506, "correct": true}
+{"id": "validation_0132", "expression": "85 + 86", "difficulty": "easy", "pred": 171, "strict_ok": true, "completion": "85 + 86 = 171\nFINAL: 171", "answer": 171, "correct": true}
+{"id": "validation_0133", "expression": "66 * 3", "difficulty": "medium", "pred": 198, "strict_ok": true, "completion": "66 * 3 = 198\nFINAL: 198", "answer": 198, "correct": true}
+{"id": "validation_0134", "expression": "69 + 74", "difficulty": "easy", "pred": 143, "strict_ok": true, "completion": "69 + 74 = 143\nFINAL: 143", "answer": 143, "correct": true}
+{"id": "validation_0135", "expression": "73 * 9", "difficulty": "medium", "pred": 657, "strict_ok": true, "completion": "73 * 9 = 657\nFINAL: 657", "answer": 657, "correct": true}
+{"id": "validation_0136", "expression": "38 * 7", "difficulty": "medium", "pred": 266, "strict_ok": true, "completion": "38 * 7 = 266\nFINAL: 266", "answer": 266, "correct": true}
+{"id": "validation_0137", "expression": "36 * 82 - 50", "difficulty": "hard", "pred": 2942, "strict_ok": true, "completion": "36 * 82 - 50 = 2992 - 50 = 2942\nFINAL: 2942", "answer": 2902, "correct": false}
+{"id": "validation_0138", "expression": "81 * 5", "difficulty": "medium", "pred": 405, "strict_ok": true, "completion": "81 * 5 = 405\nFINAL: 405", "answer": 405, "correct": true}
+{"id": "validation_0139", "expression": "40 + 4 * 9", "difficulty": "medium", "pred": 76, "strict_ok": true, "completion": "40 + 4 * 9 = 40 + 36 = 76\nFINAL: 76", "answer": 76, "correct": true}
+{"id": "validation_0140", "expression": "76 - 37", "difficulty": "easy", "pred": 39, "strict_ok": true, "completion": "76 - 37 = 39\nFINAL: 39", "answer": 39, "correct": true}
+{"id": "validation_0141", "expression": "67 * 78 - 39", "difficulty": "hard", "pred": 5127, "strict_ok": true, "completion": "67 * 78 - 39 = 5166 - 39 = 5127\nFINAL: 5127", "answer": 5187, "correct": false}
+{"id": "validation_0142", "expression": "59 * 6", "difficulty": "medium", "pred": 354, "strict_ok": true, "completion": "59 * 6 = 354\nFINAL: 354", "answer": 354, "correct": true}
+{"id": "validation_0143", "expression": "33 * 75 - 88", "difficulty": "hard", "pred": 2387, "strict_ok": true, "completion": "33 * 75 - 88 = 2475 - 88 = 2387\nFINAL: 2387", "answer": 2387, "correct": true}
+{"id": "validation_0144", "expression": "(99 - 62) * 3", "difficulty": "hard", "pred": 111, "strict_ok": true, "completion": "(99 - 62) * 3 = 37 * 3 = 111\nFINAL: 111", "answer": 111, "correct": true}
+{"id": "validation_0145", "expression": "50 + 2 * 2", "difficulty": "medium", "pred": 54, "strict_ok": true, "completion": "50 + 2 * 2 = 50 + 4 = 54\nFINAL: 54", "answer": 54, "correct": true}
+{"id": "validation_0146", "expression": "90 * 8", "difficulty": "medium", "pred": 720, "strict_ok": true, "completion": "90 * 8 = 720\nFINAL: 720", "answer": 720, "correct": true}
+{"id": "validation_0147", "expression": "77 + 5 * 6", "difficulty": "medium", "pred": 107, "strict_ok": true, "completion": "77 + 5 * 6 = 77 + 30 = 107\nFINAL: 107", "answer": 107, "correct": true}
+{"id": "validation_0148", "expression": "31 + 91", "difficulty": "easy", "pred": 122, "strict_ok": true, "completion": "31 + 91 = 122\nFINAL: 122", "answer": 122, "correct": true}
+{"id": "validation_0149", "expression": "80 + 6 * 9", "difficulty": "medium", "pred": 134, "strict_ok": true, "completion": "80 + 6 * 9 = 80 + 54 = 134\nFINAL: 134", "answer": 134, "correct": true}
+{"id": "validation_0150", "expression": "(88 - 42) * 8", "difficulty": "hard", "pred": 368, "strict_ok": true, "completion": "(88 - 42) * 8 = 46 * 8 = 368\nFINAL: 368", "answer": 368, "correct": true}
+{"id": "validation_0151", "expression": "71 + 9 * 9", "difficulty": "medium", "pred": 152, "strict_ok": true, "completion": "71 + 9 * 9 = 71 + 81 = 152\nFINAL: 152", "answer": 152, "correct": true}
+{"id": "validation_0152", "expression": "49 + 95", "difficulty": "easy", "pred": 144, "strict_ok": true, "completion": "49 + 95 = 144\nFINAL: 144", "answer": 144, "correct": true}
+{"id": "validation_0153", "expression": "27 + 5 * 6", "difficulty": "medium", "pred": 57, "strict_ok": true, "completion": "27 + 5 * 6 = 27 + 30 = 57\nFINAL: 57", "answer": 57, "correct": true}
+{"id": "validation_0154", "expression": "49 * 50 - 73", "difficulty": "hard", "pred": 2377, "strict_ok": true, "completion": "49 * 50 - 73 = 2450 - 73 = 2377\nFINAL: 2377", "answer": 2377, "correct": true}
+{"id": "validation_0155", "expression": "35 * 66 - 69", "difficulty": "hard", "pred": 2241, "strict_ok": true, "completion": "35 * 66 - 69 = 2310 - 69 = 2241\nFINAL: 2241", "answer": 2241, "correct": true}
+{"id": "validation_0156", "expression": "31 * 67 - 32", "difficulty": "hard", "pred": 1985, "strict_ok": true, "completion": "31 * 67 - 32 = 2017 - 32 = 1985\nFINAL: 1985", "answer": 2045, "correct": false}
+{"id": "validation_0157", "expression": "47 * 76 - 57", "difficulty": "hard", "pred": 3545, "strict_ok": true, "completion": "47 * 76 - 57 = 3552 - 57 = 3545\nFINAL: 3545", "answer": 3515, "correct": false}
+{"id": "validation_0158", "expression": "81 + 9 * 9", "difficulty": "medium", "pred": 162, "strict_ok": true, "completion": "81 + 9 * 9 = 81 + 81 = 162\nFINAL: 162", "answer": 162, "correct": true}
+{"id": "validation_0159", "expression": "81 + 6 * 8", "difficulty": "medium", "pred": 129, "strict_ok": true, "completion": "81 + 6 * 8 = 81 + 48 = 129\nFINAL: 129", "answer": 129, "correct": true}
+{"id": "validation_0160", "expression": "19 * 31 - 69", "difficulty": "hard", "pred": 520, "strict_ok": true, "completion": "19 * 31 - 69 = 589 - 69 = 520\nFINAL: 520", "answer": 520, "correct": true}
+{"id": "validation_0161", "expression": "59 * 80 - 82", "difficulty": "hard", "pred": 4638, "strict_ok": true, "completion": "59 * 80 - 82 = 4720 - 82 = 4638\nFINAL: 4638", "answer": 4638, "correct": true}
+{"id": "validation_0162", "expression": "(88 - 58) * 8", "difficulty": "hard", "pred": 240, "strict_ok": true, "completion": "(88 - 58) * 8 = 30 * 8 = 240\nFINAL: 240", "answer": 240, "correct": true}
+{"id": "validation_0163", "expression": "25 * 6", "difficulty": "medium", "pred": 150, "strict_ok": true, "completion": "25 * 6 = 150\nFINAL: 150", "answer": 150, "correct": true}
+{"id": "validation_0164", "expression": "54 - 10", "difficulty": "easy", "pred": 44, "strict_ok": true, "completion": "54 - 10 = 44\nFINAL: 44", "answer": 44, "correct": true}
+{"id": "validation_0165", "expression": "61 + 2 * 4", "difficulty": "medium", "pred": 69, "strict_ok": true, "completion": "61 + 2 * 4 = 61 + 8 = 69\nFINAL: 69", "answer": 69, "correct": true}
+{"id": "validation_0166", "expression": "30 + 98", "difficulty": "easy", "pred": 128, "strict_ok": true, "completion": "30 + 98 = 128\nFINAL: 128", "answer": 128, "correct": true}
+{"id": "validation_0167", "expression": "45 * 3", "difficulty": "medium", "pred": 135, "strict_ok": true, "completion": "45 * 3 = 135\nFINAL: 135", "answer": 135, "correct": true}
+{"id": "validation_0168", "expression": "87 - 32", "difficulty": "easy", "pred": 55, "strict_ok": true, "completion": "87 - 32 = 55\nFINAL: 55", "answer": 55, "correct": true}
+{"id": "validation_0169", "expression": "81 - 34", "difficulty": "easy", "pred": 47, "strict_ok": true, "completion": "81 - 34 = 47\nFINAL: 47", "answer": 47, "correct": true}
+{"id": "validation_0170", "expression": "(62 - 13) * 7", "difficulty": "hard", "pred": 343, "strict_ok": true, "completion": "(62 - 13) * 7 = 49 * 7 = 343\nFINAL: 343", "answer": 343, "correct": true}
+{"id": "validation_0171", "expression": "58 + 67", "difficulty": "easy", "pred": 125, "strict_ok": true, "completion": "58 + 67 = 125\nFINAL: 125", "answer": 125, "correct": true}
+{"id": "validation_0172", "expression": "34 * 7", "difficulty": "medium", "pred": 238, "strict_ok": true, "completion": "34 * 7 = 238\nFINAL: 238", "answer": 238, "correct": true}
+{"id": "validation_0173", "expression": "15 + 56", "difficulty": "easy", "pred": 71, "strict_ok": true, "completion": "15 + 56 = 71\nFINAL: 71", "answer": 71, "correct": true}
+{"id": "validation_0174", "expression": "11 + 4 * 9", "difficulty": "medium", "pred": 47, "strict_ok": true, "completion": "11 + 4 * 9 = 11 + 36 = 47\nFINAL: 47", "answer": 47, "correct": true}
+{"id": "validation_0175", "expression": "91 * 7", "difficulty": "medium", "pred": 637, "strict_ok": true, "completion": "91 * 7 = 637\nFINAL: 637", "answer": 637, "correct": true}
+{"id": "validation_0176", "expression": "52 + 2 * 7", "difficulty": "medium", "pred": 66, "strict_ok": true, "completion": "52 + 2 * 7 = 52 + 14 = 66\nFINAL: 66", "answer": 66, "correct": true}
+{"id": "validation_0177", "expression": "49 + 6 * 8", "difficulty": "medium", "pred": 97, "strict_ok": true, "completion": "49 + 6 * 8 = 49 + 48 = 97\nFINAL: 97", "answer": 97, "correct": true}
+{"id": "validation_0178", "expression": "17 + 5 * 8", "difficulty": "medium", "pred": 57, "strict_ok": true, "completion": "17 + 5 * 8 = 17 + 40 = 57\nFINAL: 57", "answer": 57, "correct": true}
+{"id": "validation_0179", "expression": "(25 - 19) * 6", "difficulty": "hard", "pred": 36, "strict_ok": true, "completion": "(25 - 19) * 6 = 6 * 6 = 36\nFINAL: 36", "answer": 36, "correct": true}
+{"id": "validation_0180", "expression": "73 - 28", "difficulty": "easy", "pred": 45, "strict_ok": true, "completion": "73 - 28 = 45\nFINAL: 45", "answer": 45, "correct": true}
+{"id": "validation_0181", "expression": "65 - 41", "difficulty": "easy", "pred": 24, "strict_ok": true, "completion": "65 - 41 = 24\nFINAL: 24", "answer": 24, "correct": true}
+{"id": "validation_0182", "expression": "61 - 18", "difficulty": "easy", "pred": 43, "strict_ok": true, "completion": "61 - 18 = 43\nFINAL: 43", "answer": 43, "correct": true}
+{"id": "validation_0183", "expression": "57 + 4 * 8", "difficulty": "medium", "pred": 89, "strict_ok": true, "completion": "57 + 4 * 8 = 57 + 32 = 89\nFINAL: 89", "answer": 89, "correct": true}
+{"id": "validation_0184", "expression": "43 + 78", "difficulty": "easy", "pred": 121, "strict_ok": true, "completion": "43 + 78 = 121\nFINAL: 121", "answer": 121, "correct": true}
+{"id": "validation_0185", "expression": "48 - 16", "difficulty": "easy", "pred": 32, "strict_ok": true, "completion": "48 - 16 = 32\nFINAL: 32", "answer": 32, "correct": true}
+{"id": "validation_0186", "expression": "(79 - 42) * 6", "difficulty": "hard", "pred": 222, "strict_ok": true, "completion": "(79 - 42) * 6 = 37 * 6 = 222\nFINAL: 222", "answer": 222, "correct": true}
+{"id": "validation_0187", "expression": "32 + 7 * 8", "difficulty": "medium", "pred": 88, "strict_ok": true, "completion": "32 + 7 * 8 = 32 + 56 = 88\nFINAL: 88", "answer": 88, "correct": true}
+{"id": "validation_0188", "expression": "78 * 88 - 27", "difficulty": "hard", "pred": 6957, "strict_ok": true, "completion": "78 * 88 - 27 = 6984 - 27 = 6957\nFINAL: 6957", "answer": 6837, "correct": false}
+{"id": "validation_0189", "expression": "76 - 73", "difficulty": "easy", "pred": 3, "strict_ok": true, "completion": "76 - 73 = 3\nFINAL: 3", "answer": 3, "correct": true}
+{"id": "validation_0190", "expression": "17 * 5", "difficulty": "medium", "pred": 85, "strict_ok": true, "completion": "17 * 5 = 85\nFINAL: 85", "answer": 85, "correct": true}
+{"id": "validation_0191", "expression": "56 * 9", "difficulty": "medium", "pred": 504, "strict_ok": true, "completion": "56 * 9 = 504\nFINAL: 504", "answer": 504, "correct": true}
+{"id": "validation_0192", "expression": "10 + 33", "difficulty": "easy", "pred": 43, "strict_ok": true, "completion": "10 + 33 = 43\nFINAL: 43", "answer": 43, "correct": true}
+{"id": "validation_0193", "expression": "(62 - 36) * 2", "difficulty": "hard", "pred": 52, "strict_ok": true, "completion": "(62 - 36) * 2 = 26 * 2 = 52\nFINAL: 52", "answer": 52, "correct": true}
+{"id": "validation_0194", "expression": "36 + 2 * 8", "difficulty": "medium", "pred": 52, "strict_ok": true, "completion": "36 + 2 * 8 = 36 + 16 = 52\nFINAL: 52", "answer": 52, "correct": true}
+{"id": "validation_0195", "expression": "79 * 97 - 43", "difficulty": "hard", "pred": 7620, "strict_ok": true, "completion": "79 * 97 - 43 = 7663 - 43 = 7620\nFINAL: 7620", "answer": 7620, "correct": true}
+{"id": "validation_0196", "expression": "(86 - 86) * 6", "difficulty": "hard", "pred": 0, "strict_ok": true, "completion": "(86 - 86) * 6 = 0 * 6 = 0\nFINAL: 0", "answer": 0, "correct": true}
+{"id": "validation_0197", "expression": "31 + 6 * 9", "difficulty": "medium", "pred": 85, "strict_ok": true, "completion": "31 + 6 * 9 = 31 + 54 = 85\nFINAL: 85", "answer": 85, "correct": true}
+{"id": "validation_0198", "expression": "(66 - 30) * 7", "difficulty": "hard", "pred": 252, "strict_ok": true, "completion": "(66 - 30) * 7 = 36 * 7 = 252\nFINAL: 252", "answer": 252, "correct": true}
+{"id": "validation_0199", "expression": "37 * 3", "difficulty": "medium", "pred": 111, "strict_ok": true, "completion": "37 * 3 = 111\nFINAL: 111", "answer": 111, "correct": true}
+{"id": "validation_0200", "expression": "75 - 67", "difficulty": "easy", "pred": 8, "strict_ok": true, "completion": "75 - 67 = 8\n\nFINAL: 8", "answer": 8, "correct": true}
+{"id": "validation_0201", "expression": "(51 - 50) * 7", "difficulty": "hard", "pred": 7, "strict_ok": true, "completion": "(51 - 50) * 7 = 1 * 7 = 7\nFINAL: 7", "answer": 7, "correct": true}
+{"id": "validation_0202", "expression": "14 * 4", "difficulty": "medium", "pred": 56, "strict_ok": true, "completion": "14 * 4 = 56\nFINAL: 56", "answer": 56, "correct": true}
+{"id": "validation_0203", "expression": "79 - 32", "difficulty": "easy", "pred": 47, "strict_ok": true, "completion": "79 - 32 = 47\nFINAL: 47", "answer": 47, "correct": true}
+{"id": "validation_0204", "expression": "(52 - 25) * 7", "difficulty": "hard", "pred": 189, "strict_ok": true, "completion": "(52 - 25) * 7 = 27 * 7 = 189\nFINAL: 189", "answer": 189, "correct": true}
+{"id": "validation_0205", "expression": "81 * 3", "difficulty": "medium", "pred": 243, "strict_ok": true, "completion": "81 * 3 = 243\nFINAL: 243", "answer": 243, "correct": true}
+{"id": "validation_0206", "expression": "69 - 50", "difficulty": "easy", "pred": 19, "strict_ok": true, "completion": "69 - 50 = 19\nFINAL: 19", "answer": 19, "correct": true}
+{"id": "validation_0207", "expression": "(56 - 26) * 5", "difficulty": "hard", "pred": 150, "strict_ok": true, "completion": "(56 - 26) * 5 = 30 * 5 = 150\nFINAL: 150", "answer": 150, "correct": true}
+{"id": "validation_0208", "expression": "42 * 66 - 35", "difficulty": "hard", "pred": 2737, "strict_ok": true, "completion": "42 * 66 - 35 = 2772 - 35 = 2737\nFINAL: 2737", "answer": 2737, "correct": true}
+{"id": "validation_0209", "expression": "18 * 25 - 60", "difficulty": "hard", "pred": 390, "strict_ok": true, "completion": "18 * 25 - 60 = 450 - 60 = 390\nFINAL: 390", "answer": 390, "correct": true}
+{"id": "validation_0210", "expression": "64 - 44", "difficulty": "easy", "pred": 20, "strict_ok": true, "completion": "64 - 44 = 20\nFINAL: 20", "answer": 20, "correct": true}
+{"id": "validation_0211", "expression": "48 * 64 - 67", "difficulty": "hard", "pred": 3005, "strict_ok": true, "completion": "48 * 64 - 67 = 3072 - 67 = 3005\nFINAL: 3005", "answer": 3005, "correct": true}
+{"id": "validation_0212", "expression": "47 * 70 - 90", "difficulty": "hard", "pred": 3200, "strict_ok": true, "completion": "47 * 70 - 90 = 3290 - 90 = 3200\nFINAL: 3200", "answer": 3200, "correct": true}
+{"id": "validation_0213", "expression": "61 - 31", "difficulty": "easy", "pred": 30, "strict_ok": true, "completion": "61 - 31 = 30\nFINAL: 30", "answer": 30, "correct": true}
+{"id": "validation_0214", "expression": "59 - 54", "difficulty": "easy", "pred": 5, "strict_ok": true, "completion": "59 - 54 = 5\n\nFINAL: 5", "answer": 5, "correct": true}
+{"id": "validation_0215", "expression": "(44 - 17) * 9", "difficulty": "hard", "pred": 243, "strict_ok": true, "completion": "(44 - 17) * 9 = 27 * 9 = 243\nFINAL: 243", "answer": 243, "correct": true}
+{"id": "validation_0216", "expression": "(38 - 23) * 6", "difficulty": "hard", "pred": 90, "strict_ok": true, "completion": "(38 - 23) * 6 = 15 * 6 = 90\nFINAL: 90", "answer": 90, "correct": true}
+{"id": "validation_0217", "expression": "(21 - 11) * 5", "difficulty": "hard", "pred": 50, "strict_ok": true, "completion": "(21 - 11) * 5 = 10 * 5 = 50\nFINAL: 50", "answer": 50, "correct": true}
+{"id": "validation_0218", "expression": "55 + 5 * 6", "difficulty": "medium", "pred": 85, "strict_ok": true, "completion": "55 + 5 * 6 = 55 + 30 = 85\nFINAL: 85", "answer": 85, "correct": true}
+{"id": "validation_0219", "expression": "82 + 4 * 7", "difficulty": "medium", "pred": 110, "strict_ok": true, "completion": "82 + 4 * 7 = 82 + 28 = 110\nFINAL: 110", "answer": 110, "correct": true}
+{"id": "validation_0220", "expression": "29 - 15", "difficulty": "easy", "pred": 14, "strict_ok": true, "completion": "29 - 15 = 14\nFINAL: 14", "answer": 14, "correct": true}
+{"id": "validation_0221", "expression": "28 * 76 - 76", "difficulty": "hard", "pred": 2052, "strict_ok": true, "completion": "28 * 76 - 76 = 2128 - 76 = 2052\nFINAL: 2052", "answer": 2052, "correct": true}
+{"id": "validation_0222", "expression": "21 + 5 * 6", "difficulty": "medium", "pred": 51, "strict_ok": true, "completion": "21 + 5 * 6 = 21 + 30 = 51\nFINAL: 51", "answer": 51, "correct": true}
+{"id": "validation_0223", "expression": "92 - 45", "difficulty": "easy", "pred": 47, "strict_ok": true, "completion": "92 - 45 = 47\nFINAL: 47", "answer": 47, "correct": true}
+{"id": "validation_0224", "expression": "56 + 5 * 9", "difficulty": "medium", "pred": 101, "strict_ok": true, "completion": "56 + 5 * 9 = 56 + 45 = 101\nFINAL: 101", "answer": 101, "correct": true}
+{"id": "validation_0225", "expression": "88 - 85", "difficulty": "easy", "pred": 3, "strict_ok": true, "completion": "88 - 85 = 3\nFINAL: 3", "answer": 3, "correct": true}
+{"id": "validation_0226", "expression": "(79 - 39) * 6", "difficulty": "hard", "pred": 240, "strict_ok": true, "completion": "(79 - 39) * 6 = 40 * 6 = 240\nFINAL: 240", "answer": 240, "correct": true}
+{"id": "validation_0227", "expression": "17 * 74 - 81", "difficulty": "hard", "pred": 1177, "strict_ok": true, "completion": "17 * 74 - 81 = 1258 - 81 = 1177\nFINAL: 1177", "answer": 1177, "correct": true}
+{"id": "validation_0228", "expression": "(53 - 13) * 9", "difficulty": "hard", "pred": 360, "strict_ok": true, "completion": "(53 - 13) * 9 = 40 * 9 = 360\nFINAL: 360", "answer": 360, "correct": true}
+{"id": "validation_0229", "expression": "96 - 91", "difficulty": "easy", "pred": 5, "strict_ok": true, "completion": "96 - 91 = 5\nFINAL: 5", "answer": 5, "correct": true}
+{"id": "validation_0230", "expression": "12 + 58", "difficulty": "easy", "pred": 70, "strict_ok": true, "completion": "12 + 58 = 70\nFINAL: 70", "answer": 70, "correct": true}
+{"id": "validation_0231", "expression": "(84 - 50) * 4", "difficulty": "hard", "pred": 136, "strict_ok": true, "completion": "(84 - 50) * 4 = 34 * 4 = 136\nFINAL: 136", "answer": 136, "correct": true}
+{"id": "validation_0232", "expression": "14 + 33", "difficulty": "easy", "pred": 47, "strict_ok": true, "completion": "14 + 33 = 47\nFINAL: 47", "answer": 47, "correct": true}
+{"id": "validation_0233", "expression": "(81 - 45) * 9", "difficulty": "hard", "pred": 324, "strict_ok": true, "completion": "(81 - 45) * 9 = 36 * 9 = 324\nFINAL: 324", "answer": 324, "correct": true}
+{"id": "validation_0234", "expression": "15 * 15 - 63", "difficulty": "hard", "pred": 162, "strict_ok": true, "completion": "15 * 15 - 63 = 225 - 63 = 162\nFINAL: 162", "answer": 162, "correct": true}
+{"id": "validation_0235", "expression": "26 * 86 - 69", "difficulty": "hard", "pred": 2147, "strict_ok": true, "completion": "26 * 86 - 69 = 2216 - 69 = 2147\nFINAL: 2147", "answer": 2167, "correct": false}
+{"id": "validation_0236", "expression": "45 - 40", "difficulty": "easy", "pred": 5, "strict_ok": true, "completion": "45 - 40 = 5\nFINAL: 5", "answer": 5, "correct": true}
+{"id": "validation_0237", "expression": "15 + 68", "difficulty": "easy", "pred": 83, "strict_ok": true, "completion": "15 + 68 = 83\nFINAL: 83", "answer": 83, "correct": true}
+{"id": "validation_0238", "expression": "29 * 52 - 43", "difficulty": "hard", "pred": 1465, "strict_ok": true, "completion": "29 * 52 - 43 = 1508 - 43 = 1465\nFINAL: 1465", "answer": 1465, "correct": true}
+{"id": "validation_0239", "expression": "26 * 4", "difficulty": "medium", "pred": 104, "strict_ok": true, "completion": "26 * 4 = 104\nFINAL: 104", "answer": 104, "correct": true}
+{"id": "validation_0240", "expression": "27 + 65", "difficulty": "easy", "pred": 92, "strict_ok": true, "completion": "27 + 65 = 92\nFINAL: 92", "answer": 92, "correct": true}
+{"id": "validation_0241", "expression": "(81 - 62) * 2", "difficulty": "hard", "pred": 38, "strict_ok": true, "completion": "(81 - 62) * 2 = 19 * 2 = 38\nFINAL: 38", "answer": 38, "correct": true}
+{"id": "validation_0242", "expression": "47 * 3", "difficulty": "medium", "pred": 141, "strict_ok": true, "completion": "47 * 3 = 141\nFINAL: 141", "answer": 141, "correct": true}
+{"id": "validation_0243", "expression": "40 + 71", "difficulty": "easy", "pred": 111, "strict_ok": true, "completion": "40 + 71 = 111\nFINAL: 111", "answer": 111, "correct": true}
+{"id": "validation_0244", "expression": "28 * 46 - 56", "difficulty": "hard", "pred": 1232, "strict_ok": true, "completion": "28 * 46 - 56 = 1288 - 56 = 1232\nFINAL: 1232", "answer": 1232, "correct": true}
+{"id": "validation_0245", "expression": "26 + 81", "difficulty": "easy", "pred": 107, "strict_ok": true, "completion": "26 + 81 = 107\nFINAL: 107", "answer": 107, "correct": true}
+{"id": "validation_0246", "expression": "65 - 49", "difficulty": "easy", "pred": 16, "strict_ok": true, "completion": "65 - 49 = 16\nFINAL: 16", "answer": 16, "correct": true}
+{"id": "validation_0247", "expression": "10 * 85 - 92", "difficulty": "hard", "pred": 758, "strict_ok": true, "completion": "10 * 85 - 92 = 850 - 92 = 758\nFINAL: 758", "answer": 758, "correct": true}
+{"id": "validation_0248", "expression": "70 * 87 - 34", "difficulty": "hard", "pred": 6056, "strict_ok": true, "completion": "70 * 87 - 34 = 6090 - 34 = 6056\nFINAL: 6056", "answer": 6056, "correct": true}
+{"id": "validation_0249", "expression": "(72 - 41) * 5", "difficulty": "hard", "pred": 155, "strict_ok": true, "completion": "(72 - 41) * 5 = 31 * 5 = 155\nFINAL: 155", "answer": 155, "correct": true}
+{"id": "validation_0250", "expression": "28 - 16", "difficulty": "easy", "pred": 12, "strict_ok": true, "completion": "28 - 16 = 12\nFINAL: 12", "answer": 12, "correct": true}
+{"id": "validation_0251", "expression": "60 - 40", "difficulty": "easy", "pred": 20, "strict_ok": true, "completion": "60 - 40 = 20\nFINAL: 20", "answer": 20, "correct": true}
+{"id": "validation_0252", "expression": "90 - 80", "difficulty": "easy", "pred": 10, "strict_ok": true, "completion": "90 - 80 = 10\nFINAL: 10", "answer": 10, "correct": true}
+{"id": "validation_0253", "expression": "32 + 4 * 7", "difficulty": "medium", "pred": 60, "strict_ok": true, "completion": "32 + 4 * 7 = 32 + 28 = 60\nFINAL: 60", "answer": 60, "correct": true}
+{"id": "validation_0254", "expression": "24 - 17", "difficulty": "easy", "pred": 7, "strict_ok": true, "completion": "24 - 17 = 7\nFINAL: 7", "answer": 7, "correct": true}
+{"id": "validation_0255", "expression": "17 - 10", "difficulty": "easy", "pred": 7, "strict_ok": true, "completion": "17 - 10 = 7\nFINAL: 7", "answer": 7, "correct": true}
+{"id": "validation_0256", "expression": "36 * 8", "difficulty": "medium", "pred": 288, "strict_ok": true, "completion": "36 * 8 = 288\nFINAL: 288", "answer": 288, "correct": true}
+{"id": "validation_0257", "expression": "29 + 49", "difficulty": "easy", "pred": 78, "strict_ok": true, "completion": "29 + 49 = 78\nFINAL: 78", "answer": 78, "correct": true}
+{"id": "validation_0258", "expression": "49 + 96", "difficulty": "easy", "pred": 145, "strict_ok": true, "completion": "49 + 96 = 145\nFINAL: 145", "answer": 145, "correct": true}
+{"id": "validation_0259", "expression": "(73 - 30) * 7", "difficulty": "hard", "pred": 301, "strict_ok": true, "completion": "(73 - 30) * 7 = 43 * 7 = 301\nFINAL: 301", "answer": 301, "correct": true}
+{"id": "validation_0260", "expression": "56 * 6", "difficulty": "medium", "pred": 336, "strict_ok": true, "completion": "56 * 6 = 336\nFINAL: 336", "answer": 336, "correct": true}
+{"id": "validation_0261", "expression": "35 + 4 * 9", "difficulty": "medium", "pred": 71, "strict_ok": true, "completion": "35 + 4 * 9 = 35 + 36 = 71\nFINAL: 71", "answer": 71, "correct": true}
+{"id": "validation_0262", "expression": "37 - 29", "difficulty": "easy", "pred": 8, "strict_ok": true, "completion": "37 - 29 = 8\n\nFINAL: 8", "answer": 8, "correct": true}
+{"id": "validation_0263", "expression": "40 * 93 - 15", "difficulty": "hard", "pred": 3705, "strict_ok": true, "completion": "40 * 93 - 15 = 3720 - 15 = 3705\nFINAL: 3705", "answer": 3705, "correct": true}
+{"id": "validation_0264", "expression": "83 + 3 * 9", "difficulty": "medium", "pred": 110, "strict_ok": true, "completion": "83 + 3 * 9 = 83 + 27 = 110\nFINAL: 110", "answer": 110, "correct": true}
+{"id": "validation_0265", "expression": "(41 - 19) * 5", "difficulty": "hard", "pred": 110, "strict_ok": true, "completion": "(41 - 19) * 5 = 22 * 5 = 110\nFINAL: 110", "answer": 110, "correct": true}
+{"id": "validation_0266", "expression": "27 * 7", "difficulty": "medium", "pred": 189, "strict_ok": true, "completion": "27 * 7 = 189\nFINAL: 189", "answer": 189, "correct": true}
+{"id": "validation_0267", "expression": "84 - 61", "difficulty": "easy", "pred": 23, "strict_ok": true, "completion": "84 - 61 = 23\nFINAL: 23", "answer": 23, "correct": true}
+{"id": "validation_0268", "expression": "27 * 71 - 58", "difficulty": "hard", "pred": 1859, "strict_ok": true, "completion": "27 * 71 - 58 = 1917 - 58 = 1859\nFINAL: 1859", "answer": 1859, "correct": true}
+{"id": "validation_0269", "expression": "(68 - 15) * 5", "difficulty": "hard", "pred": 265, "strict_ok": true, "completion": "(68 - 15) * 5 = 53 * 5 = 265\nFINAL: 265", "answer": 265, "correct": true}
+{"id": "validation_0270", "expression": "29 + 56", "difficulty": "easy", "pred": 85, "strict_ok": true, "completion": "29 + 56 = 85\nFINAL: 85", "answer": 85, "correct": true}
+{"id": "validation_0271", "expression": "31 + 86", "difficulty": "easy", "pred": 117, "strict_ok": true, "completion": "31 + 86 = 117\nFINAL: 117", "answer": 117, "correct": true}
+{"id": "validation_0272", "expression": "(66 - 26) * 8", "difficulty": "hard", "pred": 320, "strict_ok": true, "completion": "(66 - 26) * 8 = 40 * 8 = 320\nFINAL: 320", "answer": 320, "correct": true}
+{"id": "validation_0273", "expression": "25 + 3 * 4", "difficulty": "medium", "pred": 37, "strict_ok": true, "completion": "25 + 3 * 4 = 25 + 12 = 37\nFINAL: 37", "answer": 37, "correct": true}
+{"id": "validation_0274", "expression": "11 + 88", "difficulty": "easy", "pred": 99, "strict_ok": true, "completion": "11 + 88 = 99\nFINAL: 99", "answer": 99, "correct": true}
+{"id": "validation_0275", "expression": "53 + 3 * 4", "difficulty": "medium", "pred": 65, "strict_ok": true, "completion": "53 + 3 * 4 = 53 + 12 = 65\nFINAL: 65", "answer": 65, "correct": true}
+{"id": "validation_0276", "expression": "10 * 4", "difficulty": "medium", "pred": 40, "strict_ok": true, "completion": "10 * 4 = 40\nFINAL: 40", "answer": 40, "correct": true}
+{"id": "validation_0277", "expression": "(67 - 57) * 8", "difficulty": "hard", "pred": 80, "strict_ok": true, "completion": "(67 - 57) * 8 = 10 * 8 = 80\nFINAL: 80", "answer": 80, "correct": true}
+{"id": "validation_0278", "expression": "61 + 3 * 4", "difficulty": "medium", "pred": 73, "strict_ok": true, "completion": "61 + 3 * 4 = 61 + 12 = 73\nFINAL: 73", "answer": 73, "correct": true}
+{"id": "validation_0279", "expression": "59 * 72 - 55", "difficulty": "hard", "pred": 4193, "strict_ok": true, "completion": "59 * 72 - 55 = 4248 - 55 = 4193\nFINAL: 4193", "answer": 4193, "correct": true}
+{"id": "validation_0280", "expression": "57 + 3 * 3", "difficulty": "medium", "pred": 66, "strict_ok": true, "completion": "57 + 3 * 3 = 57 + 9 = 66\nFINAL: 66", "answer": 66, "correct": true}
+{"id": "validation_0281", "expression": "44 - 31", "difficulty": "easy", "pred": 13, "strict_ok": true, "completion": "44 - 31 = 13\nFINAL: 13", "answer": 13, "correct": true}
+{"id": "validation_0282", "expression": "90 - 19", "difficulty": "easy", "pred": 71, "strict_ok": true, "completion": "90 - 19 = 71\nFINAL: 71", "answer": 71, "correct": true}
+{"id": "validation_0283", "expression": "52 + 86", "difficulty": "easy", "pred": 138, "strict_ok": true, "completion": "52 + 86 = 138\nFINAL: 138", "answer": 138, "correct": true}
+{"id": "validation_0284", "expression": "44 + 3 * 8", "difficulty": "medium", "pred": 68, "strict_ok": true, "completion": "44 + 3 * 8 = 44 + 24 = 68\nFINAL: 68", "answer": 68, "correct": true}
+{"id": "validation_0285", "expression": "21 + 93", "difficulty": "easy", "pred": 114, "strict_ok": true, "completion": "21 + 93 = 114\nFINAL: 114", "answer": 114, "correct": true}
+{"id": "validation_0286", "expression": "65 * 85 - 10", "difficulty": "hard", "pred": 5515, "strict_ok": true, "completion": "65 * 85 - 10 = 5525 - 10 = 5515\nFINAL: 5515", "answer": 5515, "correct": true}
+{"id": "validation_0287", "expression": "42 * 4", "difficulty": "medium", "pred": 168, "strict_ok": true, "completion": "42 * 4 = 168\nFINAL: 168", "answer": 168, "correct": true}
+{"id": "validation_0288", "expression": "83 * 2", "difficulty": "medium", "pred": 166, "strict_ok": true, "completion": "83 * 2 = 166\nFINAL: 166", "answer": 166, "correct": true}
+{"id": "validation_0289", "expression": "16 * 6", "difficulty": "medium", "pred": 96, "strict_ok": true, "completion": "16 * 6 = 96\nFINAL: 96", "answer": 96, "correct": true}
+{"id": "validation_0290", "expression": "87 + 4 * 5", "difficulty": "medium", "pred": 107, "strict_ok": true, "completion": "87 + 4 * 5 = 87 + 20 = 107\nFINAL: 107", "answer": 107, "correct": true}
+{"id": "validation_0291", "expression": "36 * 4", "difficulty": "medium", "pred": 144, "strict_ok": true, "completion": "36 * 4 = 144\nFINAL: 144", "answer": 144, "correct": true}
+{"id": "validation_0292", "expression": "73 - 61", "difficulty": "easy", "pred": 12, "strict_ok": true, "completion": "73 - 61 = 12\nFINAL: 12", "answer": 12, "correct": true}
+{"id": "validation_0293", "expression": "53 * 2", "difficulty": "medium", "pred": 106, "strict_ok": true, "completion": "53 * 2 = 106\nFINAL: 106", "answer": 106, "correct": true}
+{"id": "validation_0294", "expression": "11 + 35", "difficulty": "easy", "pred": 46, "strict_ok": true, "completion": "11 + 35 = 46\nFINAL: 46", "answer": 46, "correct": true}
+{"id": "validation_0295", "expression": "94 * 2", "difficulty": "medium", "pred": 188, "strict_ok": true, "completion": "94 * 2 = 188\nFINAL: 188", "answer": 188, "correct": true}
+{"id": "validation_0296", "expression": "58 - 13", "difficulty": "easy", "pred": 45, "strict_ok": true, "completion": "58 - 13 = 45\nFINAL: 45", "answer": 45, "correct": true}
+{"id": "validation_0297", "expression": "83 - 65", "difficulty": "easy", "pred": 18, "strict_ok": true, "completion": "83 - 65 = 18\nFINAL: 18", "answer": 18, "correct": true}
+{"id": "validation_0298", "expression": "72 * 6", "difficulty": "medium", "pred": 432, "strict_ok": true, "completion": "72 * 6 = 432\nFINAL: 432", "answer": 432, "correct": true}
+{"id": "validation_0299", "expression": "69 + 75", "difficulty": "easy", "pred": 144, "strict_ok": true, "completion": "69 + 75 = 144\nFINAL: 144", "answer": 144, "correct": true}

@@ -1,6 +1,6 @@
 __pycache__/
-runs/
-exp/
-logs/
+/runs/
+/exp/
+/logs/
 *.pyc
 .ipynb_checkpoints/

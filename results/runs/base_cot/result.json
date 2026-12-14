@@ -1,0 +1,21 @@
+{
+  "name": "base_cot",
+  "kind": "eval",
+  "val": {
+    "acc": 0.6733333333333333,
+    "acc_easy": 0.85,
+    "acc_medium": 0.43,
+    "acc_hard": 0.74,
+    "parsed_rate": 1.0,
+    "strict_rate": 0.55,
+    "seconds": 4.095598459243774
+  },
+  "val_acc": 0.6733333333333333,
+  "trainable_params": 0,
+  "train_minutes": 0,
+  "config": {
+    "kind": "eval",
+    "name": "base_cot",
+    "prompt": "cot"
+  }
+}

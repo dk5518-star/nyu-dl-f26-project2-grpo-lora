@@ -1,0 +1,51 @@
+{
+  "name": "sft_steps",
+  "kind": "sft",
+  "trainable_params": 540672,
+  "train_minutes": 2.3227386395136516,
+  "gpu": "NVIDIA H200",
+  "n_traces": 1794,
+  "coverage": {
+    "easy": 0.9883333333333333,
+    "medium": 0.5383333333333333,
+    "hard": 0.735
+  },
+  "config": {
+    "name": "sft_steps",
+    "seed": 0,
+    "prompt": "steps",
+    "sample_from": null,
+    "samples_per_q": 16,
+    "sample_temperature": 0.8,
+    "max_keep_per_q": 4,
+    "prefer_short": true,
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "lora_targets": [
+      "q_proj",
+      "v_proj"
+    ],
+    "rank_pattern": null,
+    "lora_dropout": 0.0,
+    "lr": 0.0001,
+    "epochs": 2,
+    "batch_size": 32,
+    "warmup_ratio": 0.05,
+    "kind": "sft",
+    "lora_preset": "qv8",
+    "alpha_mult": 2
+  },
+  "val": {
+    "acc": 0.7566666666666667,
+    "acc_easy": 0.98,
+    "acc_medium": 0.46,
+    "acc_hard": 0.83,
+    "parsed_rate": 1.0,
+    "strict_rate": 0.9133333333333333
+  },
+  "test": {
+    "parsed_rate": 1.0,
+    "strict_rate": 0.9216666666666666
+  },
+  "val_acc": 0.7566666666666667
+}

@@ -1,0 +1,21 @@
+{
+  "name": "base_fewshot",
+  "kind": "eval",
+  "val": {
+    "acc": 0.16,
+    "acc_easy": 0.2,
+    "acc_medium": 0.26,
+    "acc_hard": 0.02,
+    "parsed_rate": 1.0,
+    "strict_rate": 1.0,
+    "seconds": 1.6712329387664795
+  },
+  "val_acc": 0.16,
+  "trainable_params": 0,
+  "train_minutes": 0,
+  "config": {
+    "kind": "eval",
+    "name": "base_fewshot",
+    "prompt": "fewshot"
+  }
+}

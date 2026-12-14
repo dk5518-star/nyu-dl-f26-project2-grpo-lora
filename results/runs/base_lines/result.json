@@ -1,0 +1,21 @@
+{
+  "name": "base_lines",
+  "kind": "eval",
+  "val": {
+    "acc": 0.64,
+    "acc_easy": 0.81,
+    "acc_medium": 0.56,
+    "acc_hard": 0.55,
+    "parsed_rate": 1.0,
+    "strict_rate": 0.24666666666666667,
+    "seconds": 5.625962734222412
+  },
+  "val_acc": 0.64,
+  "trainable_params": 0,
+  "train_minutes": 0,
+  "config": {
+    "kind": "eval",
+    "name": "base_lines",
+    "prompt": "lines"
+  }
+}

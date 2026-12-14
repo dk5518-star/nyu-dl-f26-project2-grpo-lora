@@ -1,0 +1,73 @@
+{
+  "name": "w1_G4",
+  "kind": "grpo",
+  "trainable_params": 540672,
+  "best_step": 25,
+  "train_minutes": 5.4905282219251,
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "config": {
+    "name": "w1_G4",
+    "seed": 0,
+    "prompt": "basic",
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.0,
+    "lora_targets": [
+      "q_proj",
+      "v_proj"
+    ],
+    "rank_pattern": null,
+    "alpha_pattern": null,
+    "init_adapter": null,
+    "lr": 5e-05,
+    "weight_decay": 0.0,
+    "warmup_ratio": 0.03,
+    "scheduler": "cosine",
+    "max_grad_norm": 1.0,
+    "epochs": 2,
+    "max_steps": null,
+    "max_minutes": 600,
+    "prompts_per_step": 32,
+    "num_generations": 4,
+    "micro_batch": 64,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "beta": 0.0,
+    "loss_type": "dapo",
+    "scale_rewards": "group",
+    "epsilon": 0.2,
+    "epsilon_high": null,
+    "num_iterations": 1,
+    "max_completion_length": 128,
+    "mask_truncated": false,
+    "reward": {
+      "correct": 1.0,
+      "fmt": 0.1,
+      "partial": 0.0,
+      "strict": true,
+      "len_penalty": 0.0,
+      "len_target": 96,
+      "overrun_penalty": 0.0
+    },
+    "curriculum": "none",
+    "difficulty_weights": null,
+    "drop_solved": 0.0,
+    "eval_every": 25,
+    "kind": "grpo",
+    "lora_preset": "qv8",
+    "alpha_mult": 2
+  },
+  "val": {
+    "acc": 0.9466666666666667,
+    "acc_easy": 0.99,
+    "acc_medium": 1.0,
+    "acc_hard": 0.85,
+    "parsed_rate": 1.0,
+    "strict_rate": 0.9933333333333333
+  },
+  "test": {
+    "parsed_rate": 1.0,
+    "strict_rate": 0.9883333333333333
+  },
+  "val_acc": 0.9466666666666667
+}

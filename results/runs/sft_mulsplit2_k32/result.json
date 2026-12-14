@@ -1,0 +1,51 @@
+{
+  "name": "sft_mulsplit2_k32",
+  "kind": "sft",
+  "trainable_params": 540672,
+  "train_minutes": 12.337047163645426,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "n_traces": 4468,
+  "coverage": {
+    "easy": 0.9916666666666667,
+    "medium": 0.97,
+    "hard": 0.6783333333333333
+  },
+  "config": {
+    "name": "sft_mulsplit2_k32",
+    "seed": 0,
+    "prompt": "mulsplit2",
+    "sample_from": null,
+    "samples_per_q": 32,
+    "sample_temperature": 0.8,
+    "max_keep_per_q": 4,
+    "prefer_short": true,
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "lora_targets": [
+      "q_proj",
+      "v_proj"
+    ],
+    "rank_pattern": null,
+    "lora_dropout": 0.0,
+    "lr": 0.0001,
+    "epochs": 2,
+    "batch_size": 32,
+    "warmup_ratio": 0.05,
+    "kind": "sft",
+    "lora_preset": "qv8",
+    "alpha_mult": 2
+  },
+  "val": {
+    "acc": 0.91,
+    "acc_easy": 1.0,
+    "acc_medium": 0.98,
+    "acc_hard": 0.75,
+    "parsed_rate": 1.0,
+    "strict_rate": 1.0
+  },
+  "test": {
+    "parsed_rate": 0.9983333333333333,
+    "strict_rate": 0.9983333333333333
+  },
+  "val_acc": 0.91
+}
