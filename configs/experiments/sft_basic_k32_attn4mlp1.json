@@ -1,0 +1,41 @@
+{
+  "name": "sft_basic_k32_attn4mlp1",
+  "seed": 0,
+  "prompt": "basic",
+  "sample_from": null,
+  "samples_per_q": 32,
+  "sample_temperature": 0.8,
+  "max_keep_per_q": 4,
+  "prefer_short": true,
+  "lora_r": 1,
+  "lora_alpha": 2,
+  "lora_targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "rank_pattern": {
+    "q_proj": 4,
+    "k_proj": 4,
+    "v_proj": 4,
+    "o_proj": 4
+  },
+  "lora_dropout": 0.0,
+  "lr": 0.0001,
+  "epochs": 2,
+  "batch_size": 32,
+  "warmup_ratio": 0.05,
+  "kind": "sft",
+  "lora_preset": "attn4mlp1",
+  "alpha_mult": 2,
+  "alpha_pattern": {
+    "q_proj": 8,
+    "k_proj": 8,
+    "v_proj": 8,
+    "o_proj": 8
+  }
+}

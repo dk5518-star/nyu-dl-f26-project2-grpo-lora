@@ -1,0 +1,71 @@
+{
+  "name": "w4_attn4mlp1_kl_ep4_hardw",
+  "seed": 0,
+  "prompt": "basic",
+  "lora_r": 1,
+  "lora_alpha": 2,
+  "lora_dropout": 0.0,
+  "lora_targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "rank_pattern": {
+    "q_proj": 4,
+    "k_proj": 4,
+    "v_proj": 4,
+    "o_proj": 4
+  },
+  "alpha_pattern": {
+    "q_proj": 8,
+    "k_proj": 8,
+    "v_proj": 8,
+    "o_proj": 8
+  },
+  "init_adapter": null,
+  "lr": 5e-05,
+  "weight_decay": 0.0,
+  "warmup_ratio": 0.03,
+  "scheduler": "cosine",
+  "max_grad_norm": 1.0,
+  "epochs": 4,
+  "max_steps": null,
+  "max_minutes": 600,
+  "prompts_per_step": 16,
+  "num_generations": 8,
+  "micro_batch": 64,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "beta": 0.04,
+  "loss_type": "dapo",
+  "scale_rewards": "group",
+  "epsilon": 0.2,
+  "epsilon_high": null,
+  "num_iterations": 1,
+  "max_completion_length": 128,
+  "mask_truncated": false,
+  "reward": {
+    "correct": 1.0,
+    "fmt": 0.1,
+    "partial": 0.0,
+    "strict": true,
+    "len_penalty": 0.0,
+    "len_target": 96,
+    "overrun_penalty": 0.0
+  },
+  "curriculum": "none",
+  "difficulty_weights": {
+    "easy": 0.5,
+    "medium": 1.0,
+    "hard": 2.5
+  },
+  "drop_solved": 0.0,
+  "eval_every": 25,
+  "kind": "grpo",
+  "lora_preset": "attn4mlp1",
+  "alpha_mult": 2
+}

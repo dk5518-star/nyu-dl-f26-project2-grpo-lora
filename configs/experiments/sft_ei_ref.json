@@ -1,0 +1,25 @@
+{
+  "name": "sft_ei_ref",
+  "seed": 0,
+  "prompt": "basic",
+  "sample_from": "../kaggle-contest-2-github/runs/w1_ref/best_adapter",
+  "samples_per_q": 32,
+  "sample_temperature": 0.8,
+  "max_keep_per_q": 4,
+  "prefer_short": true,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_targets": [
+    "q_proj",
+    "v_proj"
+  ],
+  "rank_pattern": null,
+  "lora_dropout": 0.0,
+  "lr": 0.0001,
+  "epochs": 2,
+  "batch_size": 32,
+  "warmup_ratio": 0.05,
+  "kind": "sft",
+  "lora_preset": "qv8",
+  "alpha_mult": 2
+}

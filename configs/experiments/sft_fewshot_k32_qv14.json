@@ -1,0 +1,26 @@
+{
+  "name": "sft_fewshot_k32_qv14",
+  "seed": 0,
+  "prompt": "fewshot",
+  "sample_from": null,
+  "samples_per_q": 32,
+  "sample_temperature": 0.8,
+  "max_keep_per_q": 4,
+  "prefer_short": true,
+  "lora_r": 14,
+  "lora_alpha": 28,
+  "lora_targets": [
+    "q_proj",
+    "v_proj"
+  ],
+  "rank_pattern": null,
+  "lora_dropout": 0.0,
+  "lr": 0.0001,
+  "epochs": 2,
+  "batch_size": 32,
+  "warmup_ratio": 0.05,
+  "kind": "sft",
+  "lora_preset": "qv14",
+  "alpha_mult": 2,
+  "alpha_pattern": null
+}
