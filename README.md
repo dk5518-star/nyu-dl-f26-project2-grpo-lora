@@ -94,9 +94,30 @@ The final recipe (both models):
 * Reward: 1.0 for a correct answer, 0.1 for a wrong answer with a valid last line `FINAL: <int>`, else 0.
 * Seed: 0 (set for Python, NumPy, PyTorch and the trainer).
 
-GRPO sampling on GPUs is not bit-exact, so a re-run gives a very similar but not identical adapter.
-We also saw that the same recipe can end at about 96% or at about 99.5% depending on the seed
-(see the report). The adapters in `adapters/` are the exact ones we submitted.
+### What to expect when you re-train
+
+GRPO sampling on GPUs is not bit-exact. Two runs with the same config and the same seed
+start to differ after a few steps, and they can end in different places.
+The same recipe ends either near 99% (the model learns to split products into tens and ones)
+or near 95-96% (it does not). See the report for details.
+
+We checked this after the competition. We cloned this repository, installed `requirements.txt`
+in a new environment, and ran the Final A command above five times (seed 0, RTX PRO 6000):
+
+| Run | Val acc | Easy | Medium | Hard | Note |
+|---|---|---|---|---|---|
+| Submitted Final A | 99.67% | 100% | 100% | 99% | the adapter in `adapters/final_a` |
+| Re-run 1 | 96.33% | 100% | 100% | 89% | |
+| Re-run 2 | 96.33% | 100% | 100% | 89% | |
+| Re-run 3 | **99.00%** | 100% | 100% | 97% | found the splitting strategy |
+| Re-run 4 | 95.33% | 100% | 99% | 87% | |
+| Re-run 5 | 95.33% | 100% | 100% | 86% | collapsed at step 100; best checkpoint is from step 50 |
+
+The logs of these runs are in `results/reruns/` (numbered as in the table; each run was named `final_a`, `final_a_rerun2`, ... when it ran).
+So one of five re-runs reached 99%. The others ended near 95-96%.
+If you re-train, expect a result in this range, and run a few times if you want the high outcome.
+The adapters in `adapters/` are the exact ones we submitted, and they reproduce the
+submitted predictions exactly (600/600, see the notebook).
 
 ## Reproducing the other experiments
 
